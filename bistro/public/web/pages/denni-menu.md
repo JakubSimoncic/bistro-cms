@@ -3,18 +3,18 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Hovězí guláš, červená cibule, beraní roh, domácí houskový knedlík** 255 Kč
+* **MENU 1: Polévka + ** 
 * **MENU 2: Polévka + Domácí sekaná s bramborovým salátem** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
-* **Bramboračka** 35 Kč
-* **Čočková s uzeninou** 35 Kč
+* **Hovězí vývar** 35 Kč
+* **Dršťková** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
 * **150g Segedínský vepřový guláš, houskový knedlík** 185 Kč
-* **150g Hovězí guláš, červená cibule, beraní roh, domácí houskový knedlík** 235 Kč
+* **150g Hovězí cikánská pečeně, pečená jasmínová rýže** 215 Kč
 * **150g Halušky s trhaným kachním masem, dušené hlávkové červené zelí, vídeňská cibulka** 215 Kč
 * **150g Domácí sekaná s bramborovým salátem** 185 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 195 Kč
