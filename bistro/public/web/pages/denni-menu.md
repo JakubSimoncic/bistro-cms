@@ -3,7 +3,7 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + ** 
+* **MENU 1: Polévka +** 
 * **MENU 2: Polévka + Domácí sekaná s bramborovým salátem** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
