@@ -13,7 +13,7 @@ title: Denní menu - EN
 
 ## MAIN COURSES
 
-* **Pork meat with sauce with egg, sausage and pickles, baked jasmine rice** 285 CZK
+* **Pork meat with sauce with egg, sausage and pickles, baked jasmine rice** 185 CZK
 * **Fried chicken schnitzel with mashed potatoes, lemon, pickles** 195 CZK
 * **Stuffed potato dumpling with smoked meat, fried with onions in lard, garnished with Viennese onions** 185 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
