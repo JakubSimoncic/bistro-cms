@@ -3,28 +3,27 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka +** 
-* **MENU 2: Polévka + Domácí sekaná s bramborovým salátem** 205 Kč
+* **MENU 1: Polévka + Smažený kuřecí řízek s bramborovou kaší, citron, kyselá okurka** 
+* **MENU 2: Polévka + Plněný bramborový knedlík uzeným masem, maštěný cibulkou na sádle, zdobený vídeňskou cibulkou** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
-* **Hovězí vývar** 35 Kč
-* **Dršťková** 35 Kč
+* **Maďarská fazolová s paprikovou klobásou** 35 Kč
+* **Květákový krém, bylinkové krutony s parmazánem** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
-* **150g Segedínský vepřový guláš, houskový knedlík** 185 Kč
-* **150g Hovězí cikánská pečeně, pečená jasmínová rýže** 215 Kč
-* **150g Halušky s trhaným kachním masem, dušené hlávkové červené zelí, vídeňská cibulka** 215 Kč
-* **150g Domácí sekaná s bramborovým salátem** 185 Kč
-* **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 195 Kč
-* **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 215 Kč
-* **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 275 Kč
-* **200g Smažené řízečky z vepřové panenky, domácí bramborový salát, citron** 245 Kč
-* **120g Smažený sýr, hranolky a tatarská omáčka** 215 Kč
+* **150g Rozlítaný vepřový španělský ptáček, pečená jasmínová rýže** 185 Kč
+* **150g Smažený kuřecí řízek s bramborovou kaší, citron, kyselá okurka** 195 Kč
+* **150g Plněný bramborový knedlík uzeným masem, maštěný cibulkou na sádle, zdobený vídeňskou cibulkou** 185 Kč
+* **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
+* **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
+* **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 255 Kč
+* **200g Smažené řízečky z vepřové panenky, domácí bramborový salát, citron** 225 Kč
+* **120g Smažený sýr, hranolky a tatarská omáčka** 195 Kč
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Bramborová nebo Čočková s uzeninou** 55 / 75 Kč
+* **Maďarská fazolová s paprikovou klobásou nebo Květákový krém, bylinkové krutony s parmazánem** 55 / 75 Kč
 
-***Nabídka platí v neděli 29.11. od 10:00 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí v pondělí 30.11. od 10:30 do zavírací hodiny nebo do vyprodání.***
