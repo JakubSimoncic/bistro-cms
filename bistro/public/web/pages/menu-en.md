@@ -3,7 +3,7 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Fried chicken schnitzel with mashed potatoes, lemon, pickles** 255 CZK
+* **MENU 1: Soup + Fried chicken schnitzel with mashed potatoes, lemon, pickles** 215 CZK
 * **MENU 2: Soup +  Stuffed potato dumpling with smoked meat, fried with onions in lard, garnished with Viennese onions** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
