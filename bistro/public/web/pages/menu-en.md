@@ -3,28 +3,27 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup +** 255 CZK
-* **MENU 2: Soup + Homemade meatloaf with potato salad** 205 CZK
+* **MENU 1: Soup + Fried chicken schnitzel with mashed potatoes, lemon, pickles** 255 CZK
+* **MENU 2: Soup +  Stuffed potato dumpling with smoked meat, fried with onions in lard, garnished with Viennese onions** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Beef broth** 35 CZK
-* **Tripe** 35 CZK
+* **Hungarian bean soup with paprika sausage** 35 CZK
+* **Cauliflower cream, herb croutons with Parmesan** 35 CZK
 
 ## MAIN COURSES
 
-* **Pork goulash with cabbage, bread dumpling** 185 CZK
-* **Gypsy roast beef, roasted jasmine rice** 215 CZK
-* **Dumplings with pulled duck meat, stewed red cabbage, Viennese onions** 215 CZK
-* **Homemade meatloaf with potato salad** 185 CZK
-* **Grilled stuffed wheat tortilla of your choice and French Fries** 195 CZK
-* **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
-* **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 275 CZK
-* **Fried pork tenderloin medallions, homemade potato salad and lemon** 245 CZK
-* **Fried cheese, French Fries and Tartar Sauce** 215 CZK
+* **Pork meat with sauce with egg, sausage and pickles, baked jasmine rice** 285 CZK
+* **Fried chicken schnitzel with mashed potatoes, lemon, pickles** 195 CZK
+* **Stuffed potato dumpling with smoked meat, fried with onions in lard, garnished with Viennese onions** 185 CZK
+* **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
+* **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
+* **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
+* **Fried pork tenderloin medallions, homemade potato salad and lemon** 225 CZK
+* **Fried cheese, French Fries and Tartar Sauce** 195 CZK
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
-* **Potato soup or Lentil soup with smoked meat** 55 / 75 CZK
+* **Hungarian bean soup with paprika sausage or Cauliflower cream, herb croutons with Parmesan** 55 / 75 CZK
 
-***Offer valid on Sunday 29.11. from 10:00 AM until closing or while supplies last.***
+***Offer valid on Monday 30.11. from 10:30 AM until closing or while supplies last.***
