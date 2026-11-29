@@ -3,7 +3,7 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Smažený kuřecí řízek s bramborovou kaší, citron, kyselá okurka** 
+* **MENU 1: Polévka + Smažený kuřecí řízek s bramborovou kaší, citron, kyselá okurka** 215 Kč
 * **MENU 2: Polévka + Plněný bramborový knedlík uzeným masem, maštěný cibulkou na sádle, zdobený vídeňskou cibulkou** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
