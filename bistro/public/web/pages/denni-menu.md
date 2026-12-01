@@ -26,4 +26,4 @@ title: Denní menu CZ
 
 * **Frankfurtská polévka nebo staročeská česnečka se slaninou, sýrem a krutony** 55 / 75 Kč
 
-***Nabídka platí v úterý 2.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí ve středu 2.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
