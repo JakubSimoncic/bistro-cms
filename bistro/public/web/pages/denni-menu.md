@@ -3,19 +3,19 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Kuřecí maso s žampiony, pórkem a smetanou, pečená jasmínová rýže** 205 Kč
-* **MENU 2: Polévka + Vepřová líčka na červeném víně a zelenině, bramborová kaše** 215 Kč
+* **MENU 1: Polévka + Vepřová játra na slanině, pečená jasmínová rýže** 195 Kč
+* **MENU 2: Polévka + Pečená kuřecí roláda plněná mletým masem a čedarem, bramborová kaše, okurka** 215 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
-* **Frankfurtská polévka** 35 Kč
 * **Staročeská česnečka se slaninou, sýrem a krutony** 35 Kč
+* **Zelňačka s paprikovou klobásou** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
-* **150g Maďarský vepřový guláš, domácí houskový knedlík** 185 Kč
-* **150g Kuřecí maso s žampiony, pórkem a smetanou, pečená jasmínová rýže** 185 Kč
-* **150g Vepřová líčka na červeném víně a zelenině, bramborová kaše** 195 Kč
+* **150g Vepřová játra na slanině, pečená jasmínová rýže** 175 Kč
+* **150g Pečená kuřecí roláda plněná mletým masem a čedarem, bramborová kaše, okurka** 195 Kč
+* **150g Vepřové výpečky, variace zelí, bramborový knedlík** 185 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
 * **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 255 Kč
@@ -24,6 +24,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Frankfurtská polévka nebo staročeská česnečka se slaninou, sýrem a krutony** 55 / 75 Kč
+* **Staročeská česnečka se slaninou, sýrem a krutony nebo Zelňačka s paprikovou klobásou** 55 / 75 Kč
 
-***Nabídka platí ve středu 2.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí ve čtvrtek 3.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
