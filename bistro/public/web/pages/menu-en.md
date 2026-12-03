@@ -3,19 +3,19 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Pork liver with bacon, baked jasmine rice** 195 CZK
-* **MENU 2: Soup + Roasted chicken roulade stuffed with ground meat and cheddar, mashed potatoes, cucumber** 215 CZK
+* **MENU 1: Soup + Baked creamy potatoes with chicken, bacon, spinach, and smoked cheese, vegetable salad** 205 CZK
+* **MENU 2: Soup + Roasted pork "pocket" stuffed with chorizo and hermelín cheese, mashed potatoes** 215 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Traditional Czech garlic soup with bacon, cheese and croutons** 35 CZK
+* **Broccoli cream soup with herb croutons** 35 CZK
 * **Cabbage soup with paprika sausage** 35 CZK
 
 ## MAIN COURSES
 
-* **Pork liver with bacon, baked jasmine rice** 175 CZK
-* **Roasted chicken roulade stuffed with ground meat and cheddar, mashed potatoes, cucumber** 195 CZK
-* **Pork roast, variety of cabbage, potato dumpling** 185 CZK
+* **Beef goulash with red onion and homemade dumplings** 215 CZK
+* **Baked creamy potatoes with chicken, bacon, spinach, and smoked cheese, vegetable salad** 185 CZK
+* **Roasted pork "pocket" stuffed with chorizo and hermelín cheese, mashed potatoes** 195 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
@@ -24,6 +24,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
-* **Traditional Czech garlic soup with bacon, cheese and croutons or Cabbage soup with paprika sausage** 55 / 75 CZK
+* **Broccoli cream soup with herb croutons or Cabbage soup with paprika sausage** 55 / 75 CZK
 
-***Offer valid on Thursday 3.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Friday 4.12. from 10:30 AM until closing or while supplies last.***
