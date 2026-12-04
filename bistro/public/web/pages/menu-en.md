@@ -19,7 +19,7 @@ title: Denní menu - EN
 * **Hungarian pork goulash, Fusilli pasta** 195 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
-* **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
+* **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 265 CZK
 * **Fried pork tenderloin medallions, homemade potato salad and lemon** 235 CZK
 * **Fried cheese, French Fries and Tartar Sauce** 215 CZK
 
