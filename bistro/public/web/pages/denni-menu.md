@@ -13,8 +13,8 @@ title: Denní menu CZ
 
 ## HLAVNÍ JÍDLA
 
-* **150g Hovězí guláš s červenou cibulí, beraním rohem a houskovým knedlíkem** 215 Kč
-* **150g Zapečené smetanové brambory s kuřecím masem, slaninou, špenátem a uzeným sýrem, zeleninový salátek** 185 Kč
+* **150g Hovězí guláš s červenou cibulí, beraním rohem a houskovým knedlíkem (každý pátek)** 215 Kč
+* **300g Zapečené smetanové brambory s kuřecím masem, slaninou, špenátem a uzeným sýrem, zeleninový salátek** 185 Kč
 * **150g Pečená vepřová kapsa plněná chorizem a hermelínem, šťouchané brambory** 195 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
