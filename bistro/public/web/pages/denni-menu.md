@@ -26,4 +26,4 @@ title: Denní menu CZ
 
 * **Gulášová polévka nebo Cibulový krém s bylinkovými krutony a parmazánem** 55 / 75 Kč
 
-***Nabídka platí v neděli 6.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí v pondělí 7.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
