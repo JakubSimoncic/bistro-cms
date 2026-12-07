@@ -3,18 +3,18 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Dumplings with chicken, pancetta, sun-dried tomatoes, garlic, onion, leek, and leaf spinach** 205 CZK
-* **MENU 2: Soup + Pork meat with mushrooms, baked jasmine rice** 235 CZK
+* **MENU 1: Soup + Fried schnitzel from minced meat with cheese, mashed potatoes and pickles** 205 CZK
+* **MENU 2: Soup +  Pork strips stroganoff, baked jasmine rice** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
 * **Goulash soup** 35 CZK
-* **Onion cream soup with herb croutons and Parmesan** 35 CZK
+* **Beef broth with meat, vegetables, and frittata noodles** 35 CZK
 
 ## MAIN COURSES
 
-* **Spicy pork mixture in potato pancakes** 185 CZK
-* **Dumplings with chicken, pancetta, sun-dried tomatoes, garlic, onion, leek, and leaf spinach** 185 CZK
+* **Chicken medallions with cheddar sauce, roasted potatoes** 215 CZK
+* **Pork strips stroganoff, baked jasmine rice** 185 CZK
 * **Pork meat with mushrooms, baked jasmine rice** 185 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
@@ -24,6 +24,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
-* **Goulash soup or Onion cream soup with herb croutons and Parmesan** 55 / 75 CZK
+* **Goulash soup or Beef broth with meat, vegetables, and frittata noodles** 55 / 75 CZK
 
-***Offer valid on Monday 7.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Tuesday 8.12. from 10:30 AM until closing or while supplies last.***
