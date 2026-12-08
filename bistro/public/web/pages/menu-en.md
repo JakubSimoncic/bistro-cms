@@ -14,8 +14,8 @@ title: Denní menu - EN
 ## MAIN COURSES
 
 * **Chicken medallions with cheddar sauce, roasted potatoes** 215 CZK
+* **Fried schnitzel from minced meat with cheese, mashed potatoes and pickles** 185 CZK
 * **Pork strips stroganoff, baked jasmine rice** 185 CZK
-* **Pork meat with mushrooms, baked jasmine rice** 185 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
