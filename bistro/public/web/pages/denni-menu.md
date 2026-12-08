@@ -4,7 +4,7 @@ title: Denní menu CZ
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
 * **MENU 1: Polévka + Smažené žampiony s vařeným bramborem a tatarkou** 195 Kč
-* **MENU 2: Polévka + Vepřová kýta se šípkovou omáčkou, domácí špekový knedlík** 205 Kč
+* **MENU 2: Polévka + Vepřová kýta se šípkovou omáčkou, domácí špekový knedlík** 215 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
