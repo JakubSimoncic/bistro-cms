@@ -13,7 +13,7 @@ title: Denní menu CZ
 
 ## HLAVNÍ JÍDLA
 
-* **150g Špagety s masovými koulemi se sýrem, italská rajčatová omáčka s bazalkou, parmazán** 185 Kč
+* **300g Špagety s masovými koulemi se sýrem, italská rajčatová omáčka s bazalkou, parmazán** 185 Kč
 * **150g Smažené žampiony s vařeným bramborem a tatarkou** 175 Kč
 * **150g Vepřová kýta se šípkovou omáčkou, domácí špekový knedlík** 195 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
