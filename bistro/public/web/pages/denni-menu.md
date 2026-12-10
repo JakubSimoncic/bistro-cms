@@ -24,6 +24,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Frankfurtská polévka nebo kapustová polévka s klobásou a bramborem** 55 / 75 Kč
+* **Boršč se zakysanou smetanou nebo kapustová polévka s klobásou a bramborem** 55 / 75 Kč
 
 ***Nabídka platí ve pátek 11.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
