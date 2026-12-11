@@ -18,10 +18,10 @@ title: Denní menu - EN
 * **Baked pork meat, red cabbage and potato dumplings** 195 CZK
 * **Beef goulash and homemade dumplings** 225 CZK
 * **Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
-* **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
+* **Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
 * **"Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
-* **Fried pork tenderloin medallions, homemade potato salad and lemon** 225 CZK
-* **Fried cheese, French Fries and Tartar Sauce** 195 CZK
+* **Fried pork tenderloin medallions, homemade potato salad and lemon** 235 CZK
+* **Fried cheese, French Fries and Tartar Sauce** 215 CZK
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
