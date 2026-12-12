@@ -9,7 +9,7 @@ title: Denní menu - EN
 ## SOUP WITH MAIN COURSE – 250ml
 
 * **Bean soup with smoked meat** 35 CZK
-* **"Kulajda"- creamy dill soup with potatos and mushrooms** 35 CZK
+* **"Kulajda"- creamy dill soup with potatoes and mushrooms** 35 CZK
 
 ## MAIN COURSES
 
