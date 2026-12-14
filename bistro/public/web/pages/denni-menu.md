@@ -3,19 +3,19 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Kuřecí Kung-pao, pečená jasmínová rýže** 205 Kč
-* **MENU 2: Polévka + Savojský vepřový řízek, bramborová kaše, kyselá okurka** 215 Kč
+* **MENU 1: Polévka + Pečené kuřecí stehno, máslová bramborová kaše, kyselá okurka** 205 Kč
+* **MENU 2: Polévka + Pečený vepřový bůček, dušené bílé zelí, variace knedlíku** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
-* **Jihočeská kulajda** 35 Kč
-* **Francouzská cibulačka, sýrový toast** 35 Kč
+* **Kuřecí vývar s masem, vejcem a bramborovým kapáním** 35 Kč
+* **Fazolová s uzeným masem** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
-* **150g Moravský vrabec, dušené bílé zelí, bramborový knedlík** 185 Kč
-* **150g Kuřecí Kung-pao, pečená jasmínová rýže** 185 Kč
-* **150g Savojský vepřový řízek, bramborová kaše, kyselá okurka** 195 Kč
+* **150g Pečené kuřecí stehno, máslová bramborová kaše, kyselá okurka** 185 Kč
+* **150g Pečený vepřový bůček, dušené bílé zelí, variace knedlíku** 185 Kč
+* **150g Hovězí štěpánská pečeně, pečená jasmínová rýže** 215 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
 * **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 255 Kč
@@ -24,6 +24,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Jihočeská kulajda nebo francouzská cibulačka, sýrový toast** 55 / 75 Kč
+* **Kuřecí vývar s masem, vejcem a bramborovým kapáním nebo Fazolová s uzeným masem** 55 / 75 Kč
 
-***Nabídka platí v pondělí 14.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí v úterý 15.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
