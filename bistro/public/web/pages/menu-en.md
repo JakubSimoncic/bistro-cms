@@ -15,7 +15,7 @@ title: Denní menu - EN
 
 * **150g Roasted chicken thigh, buttery mashed potatoes, pickled cucumber** 185 CZK
 * **150g Roasted pork belly, stewed white cabbage, dumpling variation** 185 CZK
-* **150g Savoy-style pork schnitzel, mashed potatoes, pickles** 195 CZK
+* **150g Beef Štěpánská roast, baked jasmine rice** 215 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **180g "Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
