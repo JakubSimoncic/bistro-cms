@@ -24,6 +24,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
-* **Tripe soup or Cabbage soup with sausage* 55 / 75 CZK
+* **Tripe soup or Cabbage soup with sausage** 55 / 75 CZK
 
 ***Offer valid on Wednesday 16.12. from 10:30 AM until closing or while supplies last.***
