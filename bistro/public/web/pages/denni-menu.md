@@ -3,19 +3,19 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Zapečené francouzské brambory s uzeným masem, kyselá okurka** 205 Kč
-* **MENU 2: Polévka + Srbská vepřová pečeně, pečená jasmínová rýže** 205 Kč
+* **MENU 1: Polévka + Smažený květák, vařené brambory a tatarská omáčka** 195 Kč
+* **MENU 2: Polévka + Vepřové na žampionech, pečená jasmínová rýže** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
+* **Hovězí vývar s masem, zeleninou a žemlovými knedlíčky** 35 Kč
 * **Dršťková polévka** 35 Kč
-* **Valašská kyselice** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
-* **150g Hovězí koprová omáčka, houskový knedlík** 215 Kč
-* **300g Zapečené francouzské brambory s uzeným masem, kyselá okurka** 185 Kč
-* **150g Srbská vepřová pečeně, pečená jasmínová rýže** 185 Kč
+* **150g Hovězí rajská omáčka, domácí houskový knedlík** 215 Kč
+* **180g Smažený květák, vařené brambory a tatarská omáčka** 175 Kč
+* **150g Vepřové na žampionech, pečená jasmínová rýže** 185 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
 * **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 255 Kč
@@ -24,6 +24,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Dršťková polévka nebo Valašská kyselice** 55 / 75 Kč
+* **Hovězí vývar s masem, zeleninou a žemlovými knedlíčky nebo dršťková polévka** 55 / 75 Kč
 
-***Nabídka platí ve středu 16.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí ve čtvrtek 17.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
