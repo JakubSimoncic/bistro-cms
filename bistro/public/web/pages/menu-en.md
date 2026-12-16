@@ -3,8 +3,8 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Baked potatoes with smoked meat, pickles** 195 CZK
-* **MENU 2: Soup + Serbian pork roast, baked jasmine rice** 205 CZK
+* **MENU 1: Soup + Baked potatoes with smoked meat, pickles** 205 CZK
+* **MENU 2: Soup + Pork meat, Serbian sauce, baked jasmine rice** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
@@ -13,9 +13,9 @@ title: Denní menu - EN
 
 ## MAIN COURSES
 
-* **150g Beef meat with dill sauce, homemade dumpling** 215 CZK
-* **150g Baked potatoes with smoked meat, pickles** 185 CZK
-* **150g Serbian pork roast, baked jasmine rice** 185 CZK
+* **150g Beef meat with creamy dill sauce, homemade dumplings** 215 CZK
+* **300g Baked potatoes with smoked meat, pickles** 185 CZK
+* **150g Pork meat, Serbian sauce, baked jasmine rice** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **180g "Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
