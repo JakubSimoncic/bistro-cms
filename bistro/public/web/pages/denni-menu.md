@@ -3,18 +3,18 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Zapečené francouzské brambory s uzeným masem, kyselá okurka** 195 Kč
+* **MENU 1: Polévka + Zapečené francouzské brambory s uzeným masem, kyselá okurka** 205 Kč
 * **MENU 2: Polévka + Srbská vepřová pečeně, pečená jasmínová rýže** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
-* **Dršťková** 35 Kč
+* **Dršťková polévka** 35 Kč
 * **Valašská kyselice** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
 * **150g Hovězí koprová omáčka, houskový knedlík** 215 Kč
-* **150g Zapečené francouzské brambory s uzeným masem, kyselá okurka** 175 Kč
+* **300g Zapečené francouzské brambory s uzeným masem, kyselá okurka** 185 Kč
 * **150g Srbská vepřová pečeně, pečená jasmínová rýže** 185 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
