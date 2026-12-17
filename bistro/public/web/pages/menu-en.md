@@ -14,7 +14,7 @@ title: Denní menu - EN
 ## MAIN COURSES
 
 * **150g Beef goulash, red onion, bread dumplings** 215 CZK
-* **180g Homemade meatloaf, mashed potatoes, pickles** 185 CZK
+* **150g Homemade meatloaf, mashed potatoes, pickles** 185 CZK
 * **150g Pork with bacon sauce, baked jasmine rice** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
