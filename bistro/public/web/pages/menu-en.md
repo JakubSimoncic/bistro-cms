@@ -3,20 +3,20 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Baked potatoes with smoked meat and eggs, pickles** 205 CZK
-* **MENU 2: Soup + Baked chicken thigh, boild potatoes, pickles** 205 CZK
+* **MENU 1: Soup + Chicken Kung-Pao, baked jasmine rice** 205 CZK
+* **MENU 2: Soup + Beef dill sauce, bread dumplings** 245 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Kale soup with sausage** 35 CZK
-* **Typical Czech tripe soup** 35 CZK
+* **South Bohemian kulajda - creamy dill soup** 35 CZK
+* **Chicken broth with meat and egg** 35 CZK
 
 ## MAIN COURSES
 
-* **150g Baked pork meat, stewed white cabbage and potato dumplings** 195 CZK
-* **150g Beef meat, meat sauce with eggs and bacon, roasted jasmine rice** 225 CZK
-* **350g Baked potatoes with smoked meat and eggs, pickles** 185 CZK
-* **230g Baked chicken thigh, boild potatoes, pickles** 185 CZK
+* **150g Serbian pork roast, baked jasmine rice** 185 CZK
+* **150g Roasted pork belly, white cabbage, potato dumpling** 225 CZK
+* **150g Chicken Kung-Pao, baked jasmine rice** 185 CZK
+* **150g Beef dill sauce, bread dumplings** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
 * **180g "Svíčková"- Beef tenderloin in creamy vegetable sauce and homemade dumplings** 255 CZK
@@ -25,6 +25,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
-* **Kale soup with sausage or Typical Czech tripe soup** 55 / 75 CZK
+* **South Bohemian kulajda - creamy dill soup or Chicken broth with meat and egg** 55 / 75 CZK
 
-***Offer valid on Saturday 19.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Sunday 20.12. from 10:30 AM until closing or while supplies last.***
