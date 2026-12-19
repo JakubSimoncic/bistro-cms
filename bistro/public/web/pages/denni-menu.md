@@ -4,7 +4,7 @@ title: Denní menu CZ
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
 * **MENU 1: Polévka + Kuřecí kung-pao, pečená jasmínová rýže** 205 Kč
-* **MENU 2: Polévka + Hovězí koprová omáčka, houskový knedlík** 205 Kč
+* **MENU 2: Polévka + Hovězí koprová omáčka, houskový knedlík** 245 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
@@ -13,7 +13,7 @@ title: Denní menu CZ
 
 ## HLAVNÍ JÍDLA
 
-* **150g Srbská vepřová pečeně, pečená jasmínová rýže** 195 Kč
+* **150g Srbská vepřová pečeně, pečená jasmínová rýže** 185 Kč
 * **150g Pečený vepřový bůček, bílé zelí, bramborový knedlík** 225 Kč
 * **150g Kuřecí kung-pao, pečená jasmínová rýže** 185 Kč
 * **150g Hovězí koprová omáčka, houskový knedlík** 185 Kč
