@@ -8,7 +8,7 @@ title: Denní menu - EN
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Goulash soup* 35 CZK
+* **Goulash soup** 35 CZK
 * **Potato soup** 35 CZK
 
 ## MAIN COURSES
