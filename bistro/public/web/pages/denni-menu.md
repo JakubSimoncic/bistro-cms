@@ -13,7 +13,7 @@ title: Denní menu CZ
 
 ## HLAVNÍ JÍDLA
 
-* **150g Smažený kuřecí řízek, bramborová kaše, citron, kyselá okurka** 185 Kč
+* **150g Smažený kuřecí řízek, bramborová kaše, citron, kyselá okurka** 195 Kč
 * **300g Halušky s uzeným masem, zelím a cibulkou** 185 Kč
 * **150g Hovězí na česneku, listový špenát, bramborový knedlík** 215 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
