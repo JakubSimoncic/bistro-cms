@@ -9,14 +9,14 @@ title: Denní menu CZ
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
 * **Jihočeská kulajda** 35 Kč
-* **Kuřecí vývar s masem a vejcem** 35 Kč
+* **Valašská kyselice** 35 Kč
 
 ## HLAVNÍ JÍDLA
 
 * **150g Srbská vepřová pečeně, pečená jasmínová rýže** 185 Kč
-* **150g Pečený vepřový bůček, bílé zelí, bramborový knedlík** 225 Kč
+* **150g Zapečené francouzské brambory s uzeným masem, kyselá okurka** 185 Kč
 * **150g Kuřecí kung-pao, pečená jasmínová rýže** 185 Kč
-* **150g Hovězí koprová omáčka, houskový knedlík** 185 Kč
+* **150g Hovězí koprová omáčka, houskový knedlík** 225 Kč
 * **1ks  Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 215 Kč
 * **180g Svíčková na smetaně, brusinkový terč, domácí houskový knedlík** 255 Kč
@@ -25,6 +25,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Jihočeská kulajda nebo Kuřecí vývar s masem a vejcem** 55 / 75 Kč
+* **Jihočeská kulajda nebo Valašská kyselice** 55 / 75 Kč
 
 ***Nabídka platí v neděli 20.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
