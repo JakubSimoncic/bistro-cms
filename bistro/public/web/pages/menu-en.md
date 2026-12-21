@@ -4,7 +4,7 @@ title: Denní menu - EN
 ## SPECIAL OFFER (Soup + Main Course)
 
 * **MENU 1: Soup + Baked chicken drumsticks in creamy paprika sauce, homemade dumplings** 205 CZK
-* **MENU 2: Soup + Fried schnitzel form minced meat with cheese, mashed potatoes, pickles** 215 CZK
+* **MENU 2: Soup + Fried schnitzel form minced meat with cheese, mashed potatoes, pickles** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
@@ -15,7 +15,7 @@ title: Denní menu - EN
 
 * **300g Spaghetti Carbonara (pancetta, garlic, egg yolk and Parmesan cheese)** 215 CZK
 * **240g Baked chicken drumsticks in creamy paprika sauce, homemade dumplings** 185 CZK
-* **150g Fried schnitzel form minced meat with cheese, mashed potatoes, pickles** 195 CZK
+* **150g Fried schnitzel form minced meat with cheese, mashed potatoes, pickles** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **150g Beef goulash, red onion, pickled peppers and bread dumplings** 235 CZK
