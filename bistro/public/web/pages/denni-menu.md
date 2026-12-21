@@ -4,7 +4,7 @@ title: Denní menu CZ
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
 * **MENU 1: Polévka + Kuřecí paličky na paprice, domácí houskový knedlík** 205 Kč
-* **MENU 2: Polévka + Smažený holandský řízek, bramborová kaše, okurka** 215 Kč
+* **MENU 2: Polévka + Smažený holandský řízek, bramborová kaše, okurka** 205 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
 
@@ -15,7 +15,7 @@ title: Denní menu CZ
 
 * **300g Špagety Carbonara (pancetta, česnek, žloutek a parmazán)** 215 Kč
 * **240g Kuřecí paličky na paprice, domácí houskový knedlík** 185 Kč
-* **150g Smažený holandský řízek, bramborová kaše, okurka** 195 Kč
+* **150g Smažený holandský řízek, bramborová kaše, okurka** 185 Kč
 * **1ks Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
 * **150g Hovězí guláš, červená cibule, beraní roh a houskový knedlík** 235 Kč
