@@ -24,6 +24,6 @@ title: Denní menu CZ
 
 ## POLÉVKA OBJEDNANÁ SAMOSTATNĚ– 250ml / 500ml
 
-* **Pórkový krém s bylinkovými krutony nebo gulášová polévka** 55 / 75 Kč
+* **Gulášová polévka nebo pórkový krém s bylinkovými krutony** 55 / 75 Kč
 
 ***Nabídka platí v úterý 22.12. od 10:30 do zavírací hodiny nebo do vyprodání.***
