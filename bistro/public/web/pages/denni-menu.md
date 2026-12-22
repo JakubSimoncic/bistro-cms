@@ -15,7 +15,7 @@ title: Denní menu CZ
 
 * **150g Rozlítaný španělský vepřový ptáček, pečená jasmínová rýže** 185 Kč
 * **150g Kuřecí kousky na medu a zázvoru se zeleninou, pečená jasmínová rýže** 185 Kč
-* **150g Smažený hermelín plněný šunkou, vařené brambory, tatarka** 195 Kč
+* **150g Smažený hermelín plněný šunkou, vařené brambory, tatarka** 185 Kč
 * **1ks Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
 * **150g Hovězí guláš, červená cibule, beraní roh a houskový knedlík** 235 Kč
