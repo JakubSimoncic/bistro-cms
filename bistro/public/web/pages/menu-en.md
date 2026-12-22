@@ -14,7 +14,7 @@ title: Denní menu - EN
 ## MAIN COURSES
 
 * **300g Spaghetti Carbonara (pancetta, garlic, egg yolk and Parmesan cheese)** 215 CZK
-* **240g Baked chicken drumsticks in creamy paprika sauce, homemade dumplings** 185 CZK
+* **3pcs Baked chicken drumsticks in creamy paprika sauce, homemade dumplings** 185 CZK
 * **150g Fried schnitzel form minced meat with cheese, mashed potatoes, pickles** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
