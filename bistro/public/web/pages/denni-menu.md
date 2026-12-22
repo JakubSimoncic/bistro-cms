@@ -14,7 +14,7 @@ title: Denní menu CZ
 ## HLAVNÍ JÍDLA
 
 * **300g Špagety Carbonara (pancetta, česnek, žloutek a parmazán)** 215 Kč
-* **240g Kuřecí paličky na paprice, domácí houskový knedlík** 185 Kč
+* **3ks Kuřecí paličky na paprice, domácí houskový knedlík** 185 Kč
 * **150g Smažený holandský řízek, bramborová kaše, okurka** 185 Kč
 * **1ks Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
