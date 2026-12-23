@@ -19,7 +19,7 @@ title: Denní menu - EN
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **150g Beef goulash, red onion, pickled peppers and bread dumplings** 235 CZK
-* **150g Fried chicken schnitzel, homemade potato salad and lemon** 225 CZK
+* **150g Fried chicken schnitzel, homemade potato salad and lemon** 215 CZK
 * **120g Fried cheese, French Fries and Tartar Sauce** 195 CZK
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
