@@ -3,27 +3,27 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Chicken pieces with honey and ginger and vegetables, baked jasmine rice** 205 CZK
-* **MENU 2: Soup + Fried camembert stuffed with ham, boiled potatoes, tartar sauce** 205 CZK
+* **MENU 1: Soup + Beef tenderloin in cream sauce, bread dumplings** 275 CZK
+* **MENU 2: Soup + Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 215 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Potato soup** 35 CZK
 * **Frankfurt soup** 35 CZK
+* **Cabbage soup** 35 CZK
 
 ## MAIN COURSES
 
-* **150g Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 185 CZK
-* **150g Chicken pieces with honey and ginger and vegetables, baked jasmine rice** 185 CZK
-* **120g Fried camembert stuffed with ham, boiled potatoes, tartar sauce** 185 CZK
-* **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
-* **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
-* **150g Beef goulash, red onion, pickled peppers and bread dumplings** 235 CZK
+* **150g Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 195 CZK
+* **150g Homemade meatloaf with potato salad** 185 CZK
+* **150g Beef tenderloin in cream sauce, bread dumplings** 255 CZK
+* **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 195 CZK
+* **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
+* **150g Beef goulash, red onion, pickled peppers and bread dumplings** 255 CZK
 * **150g Fried chicken schnitzel, homemade potato salad and lemon** 215 CZK
-* **120g Fried cheese, French Fries and Tartar Sauce** 195 CZK
+* **120g Fried cheese, French Fries and Tartar Sauce** 215 CZK
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
- * **Potato soup or Frankfurt soup** 55 / 75 CZK
+ * **Frankfurt soup or Cabbage soup** 55 / 75 CZK
 
-***Offer valid on Wednesday 23.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Saturday 26.12. from 10:30 AM until closing or while supplies last.***
