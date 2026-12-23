@@ -15,11 +15,11 @@ title: Denní menu - EN
 
 * **150g Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 185 CZK
 * **150g Chicken pieces with honey and ginger and vegetables, baked jasmine rice** 185 CZK
-* **150g Fried camembert stuffed with ham, boiled potatoes, tartar sauce** 185 CZK
+* **120g Fried camembert stuffed with ham, boiled potatoes, tartar sauce** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **150g Beef goulash, red onion, pickled peppers and bread dumplings** 235 CZK
-* **200g Fried pork tenderloin medallions, homemade potato salad and lemon** 225 CZK
+* **150g Fried chicken schnitzel, homemade potato salad and lemon** 225 CZK
 * **120g Fried cheese, French Fries and Tartar Sauce** 195 CZK
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
