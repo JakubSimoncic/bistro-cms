@@ -3,19 +3,19 @@ title: Denní menu - EN
 ---
 ## SPECIAL OFFER (Soup + Main Course)
 
-* **MENU 1: Soup + Beef tenderloin in cream sauce, bread dumplings** 265 CZK
-* **MENU 2: Soup + Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 215 CZK
+* **MENU 1: Soup + Beef dill sauce, bread dumplings** 245 CZK
+* **MENU 2: Soup + Chicken creamy paprika sauce, fusilli pasta** 205 CZK
 
 ## SOUP WITH MAIN COURSE – 250ml
 
-* **Frankfurt soup** 35 CZK
 * **Cabbage soup** 35 CZK
+* **Leek cream soup with croutons** 35 CZK
 
 ## MAIN COURSES
 
-* **150g Pork meat with sauce with sausage, eggs and pickles, baked jasmine rice** 195 CZK
-* **150g Homemade meatloaf with potato salad** 185 CZK
-* **150g Beef tenderloin in cream sauce, bread dumplings** 245 CZK
+* **150g Baked pork, spinach, potato dumpling** 195 CZK
+* **150g Beef dill sauce, bread dumplings** 225 CZK
+* **150g Chicken creamy paprika sauce, fusilli pasta** 185 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 195 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 215 CZK
 * **150g Beef goulash, red onion, pickled peppers and bread dumplings** 255 CZK
@@ -24,6 +24,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
- * **Frankfurt soup or Cabbage soup** 55 / 75 CZK
+ * **Cabbage soup or Leek cream soup with croutons** 55 / 75 CZK
 
-***Offer valid on Saturday 26.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Sunday 27.12. from 10:30 AM until closing or while supplies last.***
