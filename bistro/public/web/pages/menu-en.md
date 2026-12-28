@@ -15,7 +15,7 @@ title: Denní menu - EN
 
 * **150g Pork meat, meat sauce with mushrooms, baked jasmine rice** 185 CZK
 * **350g "Halušky"- Czech gnocchi with smoked meat, cabbage and onion** 185 CZK
-* **150g Fried chicken pocket stuffed with bacon and camembert cheese), mashed potatoes, lemon** 195 CZK
+* **150g Fried chicken pocket stuffed with bacon and camembert cheese, mashed potatoes, lemon** 195 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
 * **150g Beef goulash, red onion, pickled peppers and bread dumplings** 235 CZK
