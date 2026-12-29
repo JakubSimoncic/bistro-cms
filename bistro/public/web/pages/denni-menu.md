@@ -14,7 +14,7 @@ title: Denní menu CZ
 ## HLAVNÍ JÍDLA
 
 * **150g Segedínský vepřový guláš, domácí houskový knedlík** 195 Kč
-* **350g Mletý hovězí biftek s anglickou slaninou a vejcem, opečené brambory, tatarka** 215 Kč
+* **150g Mletý hovězí biftek s anglickou slaninou a vejcem, opečené brambory, tatarka** 215 Kč
 * **150g Kuřecí nudličky na červeném kari s kokosovým mlékem, jasmínová rýže** 195 Kč
 * **1ks Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
