@@ -24,6 +24,6 @@ title: Denní menu - EN
 
 ## SOUP ORDERED SEPARATELY – 250ml / 500ml
 
- * **"Kulajda"- creamy dill soup with potatos and mushrooms or pea soup with sausage and croutons** 55 / 75 CZK
+ * **Goulash soup or pea soup with sausage and croutons** 55 / 75 CZK
 
-***Offer valid on Tuesday 31.12. from 10:30 AM until closing or while supplies last.***
+***Offer valid on Thursday 31.12. from 10:30 AM until closing or while supplies last.***
