@@ -3,7 +3,7 @@ title: Denní menu CZ
 ---
 ## ZVÝHODNĚNÁ NABÍDKA (polévka + hl. jídlo)
 
-* **MENU 1: Polévka + Novoroční čočka na kyselo, uzená rolovaná plec. cibulka, kyselá okurka** 205 Kč
+* **MENU 1: Polévka + Novoroční čočka na kyselo, uzená rolovaná plec, cibulka, kyselá okurka** 205 Kč
 * **MENU 2: Polévka + Vepřový katův šleh, bramboráčky** 215 Kč
 
 ## POLÉVKA K HLAVNÍMU JÍDLU – 250ml
@@ -14,7 +14,7 @@ title: Denní menu CZ
 ## HLAVNÍ JÍDLA
 
 * **150g Moravský vrabec, variace zelí, bramborový knedlík** 195 Kč
-* **150g Novoroční čočka na kyselo, uzená rolovaná plec. cibulka, kyselá okurka** 185 Kč
+* **150g Novoroční čočka na kyselo, uzená rolovaná plec, cibulka, kyselá okurka** 185 Kč
 * **150g Vepřový katův šleh, bramboráčky** 195 Kč
 * **1ks Grilovaná plněná pšeničná tortilla dle výběru a smažené hranolky** 185 Kč
 * **200g Trhané vepřové maso v naší BBQ omáčce, opečené brambory a salátek coleslaw** 195 Kč
