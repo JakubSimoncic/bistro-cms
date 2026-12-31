@@ -26,4 +26,4 @@ title: Denní menu CZ
 
 * **Gulášová polévka nebo Česnečka s krutony a sýrem** 55 / 75 Kč
 
-***Nabídka platí ve čtvrtek 1.1. od 10:30 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí v pátek 1.1. od 12:00 do zavírací hodiny nebo do vyprodání.***
