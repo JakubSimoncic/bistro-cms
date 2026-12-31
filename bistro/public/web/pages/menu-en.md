@@ -14,7 +14,7 @@ title: Denní menu - EN
 ## MAIN COURSES
 
 * **150g Baked pork meat, variety of cabbage, potato dumpling** 195 CZK
-* **300g Sour New Year's lentils, smoked rolled pork shoulder. onion, pickles** 185 CZK
+* **150g Sour New Year's lentils, smoked rolled pork shoulder. onion, pickles** 185 CZK
 * **150g Spicy pork and vegetable mix and potato pancakes** 195 CZK
 * **1pcs Grilled stuffed wheat tortilla of your choice and French Fries** 185 CZK
 * **150g Pulled pork meat in our BBQ sauce, roasted potatoes and coleslaw** 195 CZK
