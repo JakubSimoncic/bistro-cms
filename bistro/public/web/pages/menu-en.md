@@ -26,4 +26,4 @@ title: Denní menu - EN
 
 * **Cabbage soup with sausage or Pea soup with sausage** 55 / 75 CZK
 
-***Offer valid on Saturday 2.1. from 12:00 AM until closing or while supplies last.***
+***Offer valid on Saturday 2.1. from 10:00 AM until closing or while supplies last.***
