@@ -26,4 +26,4 @@ title: Denní menu CZ
 
 * **Zelná polévka s klobásou nebo hrachovka s uzeninou** 55 / 75 Kč
 
-***Nabídka platí v sobotu 2.1. od 12:00 do zavírací hodiny nebo do vyprodání.***
+***Nabídka platí v sobotu 2.1. od 10:00 do zavírací hodiny nebo do vyprodání.***
